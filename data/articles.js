@@ -1,5 +1,35 @@
 window.ID_ARTICLES = [
   {
+    id: "early-enteral-tmp-smx-pneumocystis-icu-2026",
+    date: "2026-11-25",
+    title: "Early enteral versus continued intravenous trimethoprim/sulfamethoxazole for Pneumocystis jirovecii pneumonia in critically ill adults: a comparative effectiveness study",
+    type: "Multicenter retrospective comparative-effectiveness cohort study",
+    journal: "Journal of Antimicrobial Chemotherapy",
+    impact: "Practice informing",
+    tags: ["Pneumocystis jirovecii pneumonia", "PJP", "Trimethoprim-sulfamethoxazole", "IV-to-oral transition", "Enteral therapy", "Critical care", "Immunocompromised hosts", "Antimicrobial stewardship"],
+    summary: "This multicenter cohort included 254 adults with proven or probable Pneumocystis pneumonia requiring intensive care from 2018 through 2025. At the 48-hour landmark, 153/254 (60.2%) were receiving enteral trimethoprim-sulfamethoxazole and 101/254 (39.8%) remained on intravenous therapy. After inverse-probability weighting and doubly robust regression, early enteral therapy was associated with lower 30-day mortality (adjusted odds ratio 0.49, 95% CI 0.27-0.89; adjusted risk difference -14.1 percentage points, 95% CI -25.6 to -2.5).",
+    change: "Early enteral therapy was also associated with lower 90-day mortality (adjusted odds ratio 0.47, 95% CI 0.25-0.88), while new renal-replacement therapy and average daily fluid balance through day 5 did not differ significantly. The findings support avoiding prolonged IV trimethoprim-sulfamethoxazole solely because a patient remains in the ICU when enteral administration and absorption are reliable; they do not establish that enteral therapy causes lower mortality or is superior to IV therapy.",
+    takeaway: "For a critically ill patient with Pneumocystis pneumonia who has functioning gastrointestinal absorption and reliable oral or feeding-tube access, consider enteral trimethoprim-sulfamethoxazole by approximately 48 hours rather than continuing IV therapy automatically. Continue IV therapy when shock, ileus, vomiting, malabsorption, or unreliable administration makes exposure uncertain, and preserve the same weight-based trimethoprim target and renal, potassium, hematologic, and toxicity monitoring.",
+    limitations: "Treatment route was selected by clinicians rather than randomized, so residual confounding and confounding by indication are substantial: patients changed to enteral therapy may have been more stable or had better gastrointestinal function. The 48-hour landmark reduces but does not eliminate time-related bias, the study does not establish noninferiority, and the mortality association should not be interpreted as proof that enteral delivery is protective. Prospective confirmation and clearer subgroup data by host type and severity are needed.",
+    link: "https://doi.org/10.1093/jac/dkag406",
+    doi: "10.1093/jac/dkag406"
+  },
+  {
+    id: "high-dose-liposomal-amphotericin-cerebral-mucormycosis-2026",
+    date: "2026-11-25",
+    title: "High-dose versus standard-dose liposomal amphotericin B for initial treatment of cerebral mucormycosis: a multicenter target trial emulation",
+    type: "Multicenter retrospective target-trial emulation",
+    journal: "Clinical Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Cerebral mucormycosis", "Mucormycosis", "Liposomal amphotericin B", "Antifungal dosing", "Central nervous system infection", "Invasive fungal infection", "Hematologic malignancy", "Immunocompromised hosts"],
+    summary: "Investigators emulated a target trial using 48 patients with proven or probable cerebral mucormycosis treated at 21 French hospitals from 2005 through 2020. The cohort included 29/48 (60%) with hematologic malignancy or hematopoietic-cell transplantation, 7/48 (15%) solid-organ transplant recipients, and 7/48 (15%) with diabetes; 29/48 (60%) had disseminated infection and 21/48 (44%) underwent surgery. Weighted 42-day survival was 60% (95% CI 37%-75%) with high-dose liposomal amphotericin B (>6 mg/kg/day) versus 27% (95% CI 5%-47%) with standard dosing (≤6 mg/kg/day), an absolute difference of 33 percentage points (95% CI 9-57).",
+    change: "High-dose therapy was associated with a weighted hazard ratio for death of 0.42 (95% CI 0.23-0.80) and 10.3 additional restricted mean survival days through day 42 (95% CI 2.1-16.9). The estimated survival difference at day 90 was 42 percentage points (95% CI 15-61). Toxicity-related discontinuation occurred in 4/23 (17%) high-dose and 2/15 (13%) standard-dose recipients; the weighted risk difference was 2 percentage points (95% CI -21 to 29), which does not exclude clinically important excess toxicity.",
+    takeaway: "These data support the existing practice of considering an initial 10 mg/kg/day liposomal amphotericin B strategy for cerebral mucormycosis, while recognizing that the study does not prove superiority. Dose selection should remain individualized and paired with urgent assessment for surgical source control, reversal of immunosuppression when feasible, and close renal, potassium, magnesium, and infusion-toxicity monitoring; the result should not be extrapolated to mucormycosis without cerebral involvement.",
+    limitations: "Only 48 patients were studied, with 23 following a high-dose and 15 a standard-dose strategy after the three-day grace period; six had not received liposomal amphotericin B and four early deaths contributed to both strategies. The retrospective analysis lacked SOFA scores, ICU status, and goals-of-care data, and later surgery or combination antifungal therapy may have differed between groups. Safety ascertainment captured treatment discontinuation rather than all creatinine changes, likely underestimating nephrotoxicity. The 16-year study period, residual confounding, imprecise estimates, and absence of COVID-associated rhino-cerebral disease limit generalizability.",
+    link: "https://doi.org/10.1093/cid/ciag753",
+    doi: "10.1093/cid/ciag753"
+  },
+  {
     id: "who-zoliflodacin-uncomplicated-urogenital-gonorrhoea-2026",
     date: "2026-11-25",
     title: "Additional treatment options for gonorrhoea",
