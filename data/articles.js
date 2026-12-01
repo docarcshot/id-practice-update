@@ -1,5 +1,35 @@
 window.ID_ARTICLES = [
   {
+    id: "cefepime-zidebactam-meropenem-cuti-pyelonephritis-rct-2026",
+    date: "2026-11-30",
+    title: "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial",
+    type: "Phase 3 double-blind randomized noninferiority trial",
+    journal: "JAMA",
+    impact: "Practice informing",
+    tags: ["Complicated UTI", "Pyelonephritis", "Cefepime-zidebactam", "Meropenem", "Carbapenem-sparing therapy", "Antimicrobial resistance", "Gram-negative infection", "Randomized trial"],
+    summary: "This phase 3 double-blind trial randomized 530 hospitalized adults at 44 centers in nine countries 2:1 to cefepime-zidebactam 3 g IV every 8 hours or meropenem 1 g IV every 8 hours for 7-10 days; 529 received treatment and 417 with a qualifying baseline pathogen comprised the primary efficacy population. At test of cure, clinical cure plus microbiologic eradication occurred in 250/281 (89.0%) cefepime-zidebactam recipients versus 93/136 (68.4%) meropenem recipients (difference 20.6 percentage points, 95% CI 12.3-29.5), meeting the prespecified -15-point noninferiority margin.",
+    change: "Clinical cure itself was similar at 272/281 (96.8%) versus 129/136 (94.9%; difference 1.9 points, 95% CI -1.9 to 7.3); the composite separation was driven by microbiologic eradication, 256/281 (91.1%) versus 96/136 (70.6%; difference 20.5 points, 95% CI 12.6-29.2). Treatment-emergent adverse events occurred in 112/352 (31.8%) versus 50/177 (28.2%). The trial provides randomized support for cefepime-zidebactam in its complicated-UTI/pyelonephritis indication but does not establish superior patient-centered outcomes over meropenem.",
+    takeaway: "For a susceptible Gram-negative complicated UTI or acute pyelonephritis requiring IV therapy, cefepime-zidebactam is a reasonable carbapenem-sparing option when available and appropriate. Interpret the higher composite success as improved urine-culture eradication rather than better clinical cure. Do not extrapolate this trial to severe sepsis, carbapenem-resistant infection, pneumonia, or other invasive syndromes; those questions require separate organism- and syndrome-specific evidence.",
+    limitations: "The -15-point noninferiority margin was wider than the -10-point margin suggested in FDA guidance, and the primary composite depended on protocol-mandated urine cultures rather than a durable patient-centered outcome. Carbapenem-resistant pathogens were excluded from the primary efficacy population, severely ill patients were excluded, baseline bacteremia was uncommon, and oral step-down or outpatient parenteral therapy was not permitted. Longer-term symptomatic recurrence was not established.",
+    link: "https://doi.org/10.1001/jama.2026.22301",
+    doi: "10.1001/jama.2026.22301"
+  },
+  {
+    id: "idsa-severe-histoplasmosis-initial-antifungal-consensus-2026",
+    date: "2026-11-30",
+    title: "2026 Consensus Statement by the Infectious Diseases Society of America (IDSA) on Histoplasmosis: Initial Antifungal Treatment of Severe Histoplasmosis in Adults, Children, and Pregnant Individuals: Topic Manuscript on Initial Antifungal Treatment of Severe Histoplasmosis in Adults, Children, and Pregnant Individuals",
+    type: "IDSA consensus statement with systematic review and structured expert consensus",
+    journal: "Clinical Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Histoplasmosis", "Liposomal amphotericin B", "Itraconazole", "Antifungal therapy", "Therapeutic drug monitoring", "Disseminated infection", "Central nervous system infection", "Immunocompromised hosts"],
+    summary: "IDSA reached structured expert consensus to begin amphotericin B in all patients with severe acute pulmonary or disseminated histoplasmosis, preferring liposomal amphotericin B 3 mg/kg IV daily for non-CNS disease and 5 mg/kg IV daily for CNS disease. Supporting comparative evidence is limited: in the principal older trial of AIDS-associated moderate-to-severe disseminated histoplasmosis, clinical success occurred in 45/51 (88%) liposomal-amphotericin recipients versus 14/22 (64%) given amphotericin B deoxycholate; induction deaths were 1/51 versus 3/22, and nephrotoxicity occurred in 9% versus 37%.",
+    change: "For severe non-CNS disease, 7-14 days of liposomal-amphotericin induction remains a historical guide, but the panel allows earlier transition to itraconazole when fever and cardiopulmonary instability are improving, oral therapy is tolerated, or amphotericin toxicity develops. CNS disease generally warrants 4-6 weeks of induction. Itraconazole is the preferred post-induction azole; measure a random itraconazole concentration after 1-2 weeks and target the itraconazole component at 1-4 mg/L by chromatographic assay.",
+    takeaway: "Start liposomal amphotericin B for severe acute pulmonary or disseminated histoplasmosis, using 5 mg/kg daily and a longer induction course when the CNS is involved. Load itraconazole before maintenance therapy when clinically appropriate, check interactions and absorption, and obtain therapeutic drug monitoring after 1-2 weeks. Individualize the non-CNS switch date to clinical response and amphotericin toxicity rather than treating 14 days as an inflexible minimum.",
+    limitations: "This is a consensus statement rather than a GRADE recommendation because no prospective controlled trial compares amphotericin B with itraconazole for induction of severe acute histoplasmosis. Most evidence predates 2002, largely involves people with HIV/AIDS, and focuses on mortality rather than symptom resolution or recurrence. The preferred formulation rests heavily on one small formulation-comparison trial, and optimal induction duration, management of less-severe disseminated disease, and use of alternative azoles remain uncertain.",
+    link: "https://www.idsociety.org/practice-guideline/histoplasmosis/",
+    doi: "10.1093/cid/ciag632"
+  },
+  {
     id: "early-enteral-tmp-smx-pneumocystis-icu-2026",
     date: "2026-11-25",
     title: "Early enteral versus continued intravenous trimethoprim/sulfamethoxazole for Pneumocystis jirovecii pneumonia in critically ill adults: a comparative effectiveness study",
