@@ -1,5 +1,35 @@
 window.ID_ARTICLES = [
   {
+    id: "ias-usa-hiv-treatment-recommendations-2026",
+    date: "2026-12-01",
+    title: "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society–USA Panel",
+    type: "Expert-panel recommendations with systematic evidence review",
+    journal: "JAMA",
+    impact: "Practice informing",
+    tags: ["HIV", "Antiretroviral therapy", "Dolutegravir", "Lamivudine", "Long-acting therapy", "Cabotegravir", "Rilpivirine", "Virologic failure", "Drug resistance", "Outpatient ID"],
+    summary: "The IAS-USA panel retained bictegravir/tenofovir/emtricitabine, dolutegravir plus two nucleoside reverse-transcriptase inhibitors, and dolutegravir/lamivudine as preferred initial regimens, with dolutegravir/lamivudine restricted to patients without relevant resistance or chronic hepatitis B. Supporting DOLCE data in treatment-naive adults with CD4 counts at or below 200 cells/mm3 showed week-48 HIV RNA below 50 copies/mL in 125/152 (82.2%) receiving dolutegravir/lamivudine versus 62/77 (80.5%) receiving dolutegravir plus tenofovir and emtricitabine or lamivudine (adjusted difference 2.0 percentage points, 95% CI -8.7 to 12.8).",
+    change: "Dolutegravir/lamivudine may be used at baseline HIV RNA at or above 500,000 copies/mL, but viral load should be checked every 4-8 weeks until suppression; it remains inappropriate for rapid start before genotype, HIV RNA, and hepatitis B results or during an acute opportunistic infection. For selected patients with persistent viremia caused by inability to adhere to oral therapy and no cabotegravir or rilpivirine resistance, the panel recommends long-acting cabotegravir/rilpivirine with case management and injection support. In a small randomized trial informing this strategy, HIV RNA below 200 copies/mL at week 24 occurred in 22/25 (88%) assigned immediate injections versus 11/20 (55%) continuing oral ART before delayed switch (relative risk for failure 0.27, 95% CI 0.08-0.86).",
+    takeaway: "Continue integrase-based therapy as the default initial approach. Dolutegravir/lamivudine is reasonable despite very high baseline viremia only after resistance and hepatitis B exclusions and with closer early viral-load monitoring. Consider long-acting cabotegravir/rilpivirine for carefully selected viremic patients whose central barrier is oral adherence, but pair it with intensive follow-up, confirm absence of component resistance and untreated hepatitis B, and do not treat it as routine unsuppressed initial therapy.",
+    limitations: "These are expert-panel recommendations rather than a new comparative trial, and several recommendations extend limited evidence. The DOLCE high-viremia subgroup was small, the randomized direct-to-injectable trial included only 45 analyzable participants, and long-acting treatment in people with adherence barriers has produced occasional two-class resistance. The recommendations overlap with the October 2026 NIH guideline update, and access, payer approval, injection attendance, hepatitis B management, prior resistance, pregnancy, and drug interactions remain patient-specific constraints.",
+    link: "https://jamanetwork.com/journals/jama/fullarticle/2857482",
+    doi: "10.1001/jama.2026.19722"
+  },
+  {
+    id: "ias-usa-hiv-sti-prevention-recommendations-2026",
+    date: "2026-12-01",
+    title: "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society–USA Panel",
+    type: "Expert-panel recommendations with systematic evidence review",
+    journal: "JAMA",
+    impact: "Practice changing",
+    tags: ["HIV", "Preexposure prophylaxis", "Postexposure prophylaxis", "Lenacapavir", "Tenofovir", "Doxycycline postexposure prophylaxis", "Sexually transmitted infections", "Vaccination", "Outpatient ID"],
+    summary: "The panel recommends discussing PrEP with all sexually active people and people using substances and providing it to anyone who requests it. Five strategies are listed: daily TDF/FTC, on-demand 2-1-1 TDF/FTC, daily TAF/FTC, injectable cabotegravir every two months, and subcutaneous lenacapavir every six months. In PURPOSE 1, HIV occurred in 0/2,134 lenacapavir recipients versus 39/2,136 receiving TAF/FTC and 16/1,068 receiving TDF/FTC; in PURPOSE 2, infection occurred in 2/2,179 versus 9/1,086 receiving TDF/FTC (rate ratio 0.11, 95% CI 0.02-0.51).",
+    change: "The recommendations support same-day PrEP initiation, TAF/FTC for receptive vaginal exposure, and on-demand 2-1-1 TDF/FTC as an alternative for planned vaginal exposure after shared decision-making. HIV postexposure prophylaxis remains 28 days of an integrase inhibitor plus two nucleoside reverse-transcriptase inhibitors started as soon as possible and no later than 72 hours. Doxycycline PEP 200 mg preferably within 24 hours and no later than 72 hours after sex is recommended for men who have sex with men and transgender women with recent or anticipated STI exposure; trials reduced syphilis and chlamydia by about 80% and gonorrhea by 33%-50%. The panel also permits shared-decision use for highly vulnerable people assigned female at birth despite the absence of demonstrated efficacy in the Kenyan trial.",
+    takeaway: "Offer PrEP based on patient request and preference rather than requiring disclosure of a qualifying risk category, and include twice-yearly lenacapavir among current options. Use same-day starts when acute HIV has been reasonably excluded. Treat vaginal-exposure 2-1-1 PrEP and doxycycline PEP outside the best-studied populations as evidence-limited shared decisions, not automatic defaults; explain the absence of direct efficacy data, resistance concerns, and differences from current CDC guidance and FDA labeling.",
+    limitations: "This is an expert-panel recommendation set, and the strength of evidence varies substantially across its broader positions. Lenacapavir efficacy is supported by two large randomized trials, but injection-site reactions were common and delayed dosing creates a prolonged pharmacologic tail. Direct clinical efficacy data are unavailable for on-demand TDF/FTC with receptive vaginal exposure. The Kenyan doxycycline-PEP trial in cisgender women did not show benefit and detected doxycycline in only 29% of sampled hair specimens; recommendations for people assigned female at birth rest largely on pharmacokinetics and shared decision-making. Effects on gonococcal and bystander-organism resistance, pregnancy safety, long-term doxycycline exposure, payer access, and real-world adherence remain important uncertainties.",
+    link: "https://jamanetwork.com/journals/jama/fullarticle/2857481",
+    doi: "10.1001/jama.2026.19750"
+  },
+  {
     id: "cefepime-zidebactam-meropenem-cuti-pyelonephritis-rct-2026",
     date: "2026-11-30",
     title: "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial",
