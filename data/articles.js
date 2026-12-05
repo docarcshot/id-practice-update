@@ -1,5 +1,35 @@
 window.ID_ARTICLES = [
   {
+    id: "h-pylori-state-of-the-art-review-2026",
+    date: "2026-12-04",
+    title: "State-of-the-Art Review: H. pylori",
+    type: "State-of-the-art narrative review",
+    journal: "Clinical Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Helicobacter pylori", "Gastric cancer prevention", "Bismuth quadruple therapy", "Antimicrobial resistance", "Susceptibility testing", "Test of cure", "Outpatient ID", "Antimicrobial stewardship"],
+    summary: "This state-of-the-art review integrates current testing, screening, treatment, and salvage guidance for Helicobacter pylori. Because clarithromycin resistance exceeds 15% throughout the United States, the authors recommend against empiric clarithromycin triple therapy and identify 14-day bismuth quadruple therapy as the default empiric first-line regimen; reported eradication rates reach approximately 87%, although effectiveness varies with adherence and local resistance.",
+    change: "All antibiotic regimens should be given for 14 days. Confirm eradication at least four weeks after therapy with urea breath testing, stool antigen testing, or endoscopic testing after withholding proton-pump inhibitors for two weeks and antibiotics or bismuth for four weeks; serology is unsuitable for test of cure. After repeated failure, reassess adherence and prior antibiotic exposure, then pursue susceptibility testing when feasible. Gastric culture provides the broadest phenotypic assessment, while stool molecular testing can identify clarithromycin-resistance mutations without endoscopy.",
+    takeaway: "For empiric treatment in the United States, use a 14-day non-clarithromycin-first strategy unless susceptibility is known, with optimized bismuth quadruple therapy remaining the guideline default. Build test of cure into every treatment plan. Before serial salvage regimens, verify adherence, acid suppression, drug exposure, and resistance; use culture or validated molecular susceptibility testing when available rather than recycling macrolides or fluoroquinolones blindly.",
+    limitations: "This is a narrative expert review rather than a new systematic review or comparative trial. The approximately 87% eradication estimate comes from heterogeneous studies and may not reflect local resistance, regimen implementation, or adherence. Access to endoscopic culture and stool molecular testing is uneven, genotypic assays can overpredict or underpredict phenotypic resistance, and evidence for when to stop repeated eradication attempts in favor of surveillance remains limited.",
+    link: "https://doi.org/10.1093/cid/ciag692",
+    doi: "10.1093/cid/ciag692"
+  },
+  {
+    id: "cefmetazole-meropenem-esbl-e-coli-bacteremia-cefmec-2026",
+    date: "2026-12-03",
+    title: "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum beta-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial",
+    type: "Multicenter open-label randomized noninferiority trial",
+    journal: "The Lancet Infectious Diseases",
+    impact: "Worth knowing",
+    tags: ["ESBL", "Escherichia coli", "Bloodstream infection", "Cefmetazole", "Meropenem", "Carbapenem-sparing therapy", "Cephamycin", "Antimicrobial resistance", "Randomized trial", "Stewardship"],
+    summary: "CEFMEC randomized 206 adults at 27 Japanese hospitals within 72 hours of blood-culture collection to cefmetazole or meropenem 1 g IV every eight hours for 5-14 days; 199 entered the modified intention-to-treat analysis (102 cefmetazole, 97 meropenem). Participants had cefmetazole-susceptible ESBL-producing E. coli bloodstream infection and a median age of 82 years. Thirty-day mortality was 2/102 (2%) with cefmetazole versus 5/97 (5%) with meropenem, a risk difference of -3.2 percentage points with a one-sided 97.5% upper confidence bound of 2.4 points.",
+    change: "Cefmetazole met both the prespecified 10-percentage-point noninferiority margin (P=.0002) and the supportive 5-point margin (P=.0047) for 30-day mortality. Results were consistent in the microbiologically confirmed and per-protocol populations. One cefmetazole recipient developed liver injury considered possibly drug-related; no other serious adverse event was considered drug-related.",
+    takeaway: "Where cefmetazole is available, this trial supports it as definitive carbapenem-sparing therapy for selected, clinically stable adults with cefmetazole-susceptible ESBL E. coli bacteremia. It does not establish superiority, equivalence in severe sepsis, or a class effect for other cephamycins. Cefmetazole is not clinically available in the United States, so the immediate US implication is evidence for the strategy rather than a new bedside option.",
+    limitations: "The open-label trial was conducted only in Japan, excluded seven randomized participants after allocation, and observed just seven deaths, producing limited precision despite meeting the noninferiority margins. Evidence in severe illness was scarce. Eligibility required cefmetazole susceptibility and ESBL-producing E. coli, so the findings should not be extrapolated to other Enterobacterales, empiric therapy, nonsusceptible isolates, other cephamycins, or settings with different dosing and resistance patterns.",
+    link: "https://doi.org/10.1016/S1473-3099(26)00532-3",
+    doi: "10.1016/S1473-3099(26)00532-3"
+  },
+  {
     id: "ias-usa-hiv-treatment-recommendations-2026",
     date: "2026-12-01",
     title: "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society–USA Panel",
