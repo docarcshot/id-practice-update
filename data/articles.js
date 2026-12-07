@@ -1,5 +1,20 @@
 window.ID_ARTICLES = [
   {
+    id: "nature-us-antifungal-treatment-failure-invasive-candidiasis-2026",
+    date: "2026-12-05",
+    title: "NATURE-US: The Natural History of Antifungal Therapy Failure in Invasive Candidiasis in the United States (MSG-16)",
+    type: "Multicenter observational cohort study",
+    journal: "Clinical Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Invasive candidiasis", "Candidemia", "Antifungal treatment failure", "Echinocandins", "Micafungin", "Antifungal resistance", "Source control", "Critical care", "Immunocompromised hosts", "Mycobacteria / Fungi / Tropical"],
+    summary: "NATURE-US combined prospective and retrospective cohorts from five US centers and identified antifungal treatment failure in 112/1,627 (6.9%) patients with culture-proven invasive candidiasis; all failures were classified as refractory rather than recurrent infection. Of the underlying cases, 67.0% were candidemia and 33.0% deep-seated candidiasis. In the failure cohort, 77.7% required intensive care, micafungin was used in 91.1%, and global success at the end of treatment was 53.6%.",
+    change: "Recognized antifungal treatment failure was uncommon but carried severe consequences: 30-day all-cause mortality was 34/112 (30.4%), and 50/112 (44.6%) had died by six weeks; 23 additional patients were lost to follow-up, and recurrent infection occurred in 2/39 (5.1%) evaluable patients remaining at six weeks. Mean antifungal treatment duration was 69.4 days with a standard deviation of 179.8 days. The investigators concluded that failure was not primarily driven by antifungal resistance.",
+    takeaway: "Do not equate persistent candidemia or deep-seated candidiasis on an echinocandin with acquired drug resistance alone. Confirm species and susceptibility and drug exposure, but also re-evaluate source control, retained intravascular or prosthetic material, occult deep foci, and host immunosuppression before reflexively escalating antifungal therapy. This study describes prognosis and management patterns; it does not identify a superior salvage regimen.",
+    limitations: "This was a descriptive study at five referral centers, not a randomized treatment comparison. It mixed prospective and retrospective cohorts, enrolled only culture-proven disease, and provides no adjusted comparison showing which treatment, susceptibility-testing strategy, or source-control intervention improves outcomes. Failure recognition and management may have varied by center, 23/112 patients were lost by six weeks, treatment duration was extremely heterogeneous, and the accepted manuscript may change during copyediting.",
+    link: "https://doi.org/10.1093/cid/ciag769",
+    doi: "10.1093/cid/ciag769"
+  },
+  {
     id: "h-pylori-state-of-the-art-review-2026",
     date: "2026-12-04",
     title: "State-of-the-Art Review: H. pylori",
