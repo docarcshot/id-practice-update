@@ -1,5 +1,20 @@
 window.ID_ARTICLES = [
   {
+    id: "echinocandin-resistant-panresistant-candida-auris-us-2026",
+    date: "2026-12-03",
+    title: "Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023–2024",
+    type: "National laboratory surveillance and genomic epidemiology study",
+    journal: "Emerging Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Candida auris", "Echinocandin resistance", "Pan-resistance", "FKS1", "Whole-genome sequencing", "Antifungal susceptibility testing", "Infection prevention", "Healthcare transmission", "Diagnostics / Microbiology", "Mycobacteria / Fungi / Tropical"],
+    summary: "CDC's Antimicrobial Resistance Laboratory Network identified 106 echinocandin-resistant Candida auris isolates among approximately 9,100 tested from August 2023 through December 2024. After excluding incomplete or repeat records, the analysis included 92 patients from facilities in 15 states: 86 with clinical isolates, 6 with colonization isolates, and 9 with panresistant isolates. Urine accounted for 51/92 (55%) specimens and blood for 15/92 (16%).",
+    change: "Forty of 92 patients (43%), including one with a panresistant isolate, had no documented prior echinocandin exposure. Whole-genome sequencing was available for 37 patients from nine states; FKS1 hotspot mutations were found in 28, including the S639F substitution in 12 isolates. Six S639F isolates from patients without documented exposure in the same metropolitan area differed by only 1–3 single-nucleotide polymorphisms. These findings suggest possible healthcare transmission of resistant C. auris in addition to resistance emerging under antifungal pressure, although they do not prove transmission.",
+    takeaway: "Do not assume echinocandin resistance in C. auris only emerges during treatment of the individual patient. For resistant or panresistant isolates, maintain full C. auris infection-prevention precautions, confirm susceptibility, involve public health laboratories, and assess for epidemiologically linked patients or facilities. This surveillance study does not identify an effective salvage regimen or support treatment of colonization.",
+    limitations: "AR Lab Network testing was a convenience sample and did not capture all US cases. Prior echinocandin exposure could be misclassified because review focused mainly on the current facility, without a standardized lookback or consistent outside records. Sequencing was available for only 37/92 patients, epidemiologic context was insufficient to confirm transmission, and comorbidities, treatment, and outcomes were unavailable. Most specimens were urine, clinical infection and colonization were both included, and resistance used CDC tentative breakpoints rather than outcome-validated FDA or CLSI breakpoints.",
+    link: "https://doi.org/10.3201/eid3301.261369",
+    doi: "10.3201/eid3301.261369"
+  },
+  {
     id: "nature-us-antifungal-treatment-failure-invasive-candidiasis-2026",
     date: "2026-12-05",
     title: "NATURE-US: The Natural History of Antifungal Therapy Failure in Invasive Candidiasis in the United States (MSG-16)",
