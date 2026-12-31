@@ -1,5 +1,20 @@
 window.ID_ARTICLES = [
   {
+    id: "threshold-induced-antibiotics-spontaneous-bacterial-peritonitis-2026",
+    date: "2026-12-19",
+    title: "Estimating the Effect of Threshold-Induced Antibiotic Therapy for Spontaneous Bacterial Peritonitis: A Regression Discontinuity Analysis in a National Cohort",
+    type: "Fuzzy regression discontinuity analysis of a national cohort",
+    journal: "Open Forum Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Spontaneous bacterial peritonitis", "Cirrhosis", "Ascitic fluid", "Neutrophil count", "Antibiotics", "Diagnostic threshold", "Inpatient ID"],
+    summary: "Using Veterans Health Administration data, investigators evaluated 2,451 adults around the ascitic neutrophil threshold of 250 cells/mm3 used to diagnose spontaneous bacterial peritonitis. The design compared patients just above and below the threshold, where antibiotic treatment changed sharply, to estimate the effect of threshold-triggered therapy rather than relying on ordinary treatment-selection comparisons.",
+    change: "Antibiotic treatment at the threshold was associated with lower 90-day mortality: hazard ratio 0.20 (95% CI 0.04 to 1.02) using two-stage residual inclusion and 0.19 (95% CI 0.04 to 0.95) using predictor substitution. The estimate was imprecise, but the result supports treating adults who meet the current ascitic PMN threshold rather than withholding antibiotics because the count is only modestly above 250 cells/mm3.",
+    takeaway: "Continue to treat suspected SBP when ascitic fluid PMNs are at least 250 cells/mm3, while integrating the full clinical picture and promptly reassessing culture results and alternative diagnoses. A value near the threshold should not be treated as reassurance.",
+    limitations: "This was an observational analysis of US Veterans, not a randomized trial. Regression-discontinuity estimates apply most directly to patients near the threshold and may not generalize to markedly higher or lower counts, non-Veteran populations, culture-negative alternative diagnoses, or different antibiotic practices. The confidence intervals were wide, and the accepted manuscript may change during copyediting.",
+    link: "https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag862/9261414",
+    doi: "10.1093/ofid/ofag862"
+  },
+  {
     id: "cre-carriers-early-empiric-therapy-pisa-2026",
     date: "2026-12-28",
     title: "Early antibiotic therapy targeting the colonizing organism in carbapenem-resistant Enterobacterales rectal carriers with infection: a target trial emulation",
