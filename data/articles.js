@@ -1,5 +1,35 @@
 window.ID_ARTICLES = [
   {
+    id: "monitoring-early-oral-switch-copat-2026",
+    date: "2026-12-31",
+    title: "Monitoring is part of the intervention: A Systematic Review of Early Oral Switch Trial Methodology and Implications for Real-World COpAT",
+    type: "Systematic review of randomized and prospective early oral-switch studies",
+    journal: "Open Forum Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Early oral switch", "COpAT", "OPAT", "Monitoring", "Adherence", "Bacteremia", "Endocarditis", "Bone and joint infection"],
+    summary: "This systematic review examined 22 studies or protocols (17 completed studies and 5 protocols) comparing early oral switch with continued IV therapy for adults with complex infections traditionally treated with at least 14 days of IV antimicrobials, including S. aureus bacteremia, endocarditis, bone and joint infection, and cerebral abscess.",
+    change: "Clinical examination was reported in all 22 studies, but laboratory monitoring in 15/22 (68.2%), medication-adherence monitoring in 12/22 (54.5%), microbiologic reassessment in 7/22 (31.8%), and therapeutic drug monitoring in only 2/22 (9.1%). Monitoring was most structured in endocarditis and cerebral abscess trials and more pragmatic in S. aureus bacteremia and bone/joint infection studies.",
+    takeaway: "Treat early oral switch as a monitored care pathway, not simply a route change. Before switching, define the clinical follow-up, laboratory plan, adherence assessment, and source-specific imaging or microbiology reassessment needed to reproduce the trial conditions in real-world COpAT.",
+    limitations: "The review synthesized heterogeneous trials and protocols rather than estimating pooled clinical effects. Monitoring was incompletely reported, and the studies did not establish one universally correct monitoring schedule. Accepted-manuscript details may change during copyediting.",
+    link: "https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag878/9321623",
+    doi: "10.1093/ofid/ofag878"
+  },
+  {
+    id: "combination-antibiotic-therapy-staphylococcus-aureus-bacteremia-review-2026",
+    date: "2026-12-31",
+    title: "Combination Antibiotic therapy for Staphylococcus aureus Bacteremia: A systematic review",
+    type: "Systematic review",
+    journal: "Open Forum Infectious Diseases",
+    impact: "Practice informing",
+    tags: ["Staphylococcus aureus bacteremia", "Combination therapy", "Ceftaroline", "Daptomycin", "Rifampin", "Antimicrobial stewardship", "Inpatient ID"],
+    summary: "A systematic review of adult S. aureus bacteremia studies identified 7 randomized trials and 17 non-randomized studies, with 3,527 patients receiving combination therapy and 3,665 receiving comparator therapy. Beta-lactams combined with vancomycin or daptomycin were the most frequently studied regimens.",
+    change: "Few studies identified a mortality benefit from combination therapy. Daptomycin plus ceftaroline and adjunctive rifampicin were among the combinations associated with improved mortality outcomes in individual studies, but the review concluded that a consistently beneficial combination regimen has not been established.",
+    takeaway: "Do not add a second antibiotic to routine S. aureus bacteremia therapy solely to improve mortality. Reserve combination treatment for a defined clinical or microbiologic rationale and reassess the indication, toxicity, and de-escalation plan with ID expertise.",
+    limitations: "The evidence base was heterogeneous, included many non-randomized studies, and tested multiple combinations and comparators. The abstract reports study counts and direction of findings rather than a single pooled effect estimate, so regimen-specific conclusions remain uncertain. Accepted-manuscript details may change during copyediting.",
+    link: "https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag873/9315975",
+    doi: "10.1093/ofid/ofag873"
+  },
+  {
     id: "threshold-induced-antibiotics-spontaneous-bacterial-peritonitis-2026",
     date: "2026-12-19",
     title: "Estimating the Effect of Threshold-Induced Antibiotic Therapy for Spontaneous Bacterial Peritonitis: A Regression Discontinuity Analysis in a National Cohort",
